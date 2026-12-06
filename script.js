@@ -51,6 +51,13 @@ about_text: `أنا نجود العلي، خريجة علوم الحاسب من 
         web6_desc:
             "نظام لإدارة علاقات العملاء يساعد على تنظيم العملاء المحتملين والعملاء والفرص والمتابعات والأنشطة من مكان واحد.",
 
+web7_title: "AI Business Intelligence Assistant",
+
+web7_desc:
+    "مساعد ذكي لتحليل بيانات Excel وCSV، واستخراج مؤشرات الأداء الرئيسية والملخصات التنفيذية، مع رسوم بيانية تفاعلية باستخدام الذكاء الاصطناعي.",
+
+web7_link: "تجربة المشروع",
+
         view_website: "عرض الموقع",
 
         uiux_preview_desc:
@@ -159,6 +166,13 @@ I also interned at Know How Company in the Project Management department within 
 
         web6_desc:
             "A customer relationship management system for organizing leads, clients, opportunities, follow-ups, and activities in one place.",
+
+            web7_title: "AI Business Intelligence Assistant",
+
+web7_desc:
+    "An AI-powered assistant that analyzes Excel and CSV files, extracts key business KPIs, generates executive summaries, and visualizes data through interactive charts.",
+
+web7_link: "Try Project",
 
         view_website:
             "View Website",
@@ -304,6 +318,14 @@ function toggleLanguage() {
     document.getElementById('web6-desc').innerText =
         data.web6_desc;
 
+  /* AI Business Intelligence Assistant */
+
+    document.getElementById('web7-title').innerText =
+        data.web7_title;
+
+    document.getElementById('web7-desc').innerText =
+        data.web7_desc;
+
 
     /* Website Buttons */
 
@@ -325,7 +347,8 @@ function toggleLanguage() {
     document.getElementById('web6-link').innerHTML =
         `${data.view_website} <i class="fas fa-external-link-alt"></i>`;
 
-
+document.getElementById('web7-link').innerHTML =
+    `${data.web7_link} <i class="fas fa-external-link-alt"></i>`;
     /* Projects */
 
     document.getElementById('proj-title').innerText =
